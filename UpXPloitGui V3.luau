@@ -15694,13 +15694,13 @@ local script = G2L["62"];
 	
 	game:GetService("StarterGui"):SetCore("SendNotification", {
 		Title = "Hello, " ..game.Players.LocalPlayer.Name,
-		Text = "Welcome to UpXploitGui V2!",
+		Text = "Welcome to UpXploitGui V3!",
 		Icon = "https://roblox.com/asset/?id=104288871662026"
 	})
 	
 	local TextChatService = game:GetService("TextChatService")
 	local channel = TextChatService.TextChannels.RBXGeneral
-	channel:SendAsync("Hello, " ..game.Players.LocalPlayer.Name.."! Welcome to UpXploitGui V2!")
+	channel:SendAsync("Hello, " ..game.Players.LocalPlayer.Name.."! Welcome to UpXploitGui V3!")
 end;
 task.spawn(C_62);
 -- ServerStorage.UpXploitGui.HelpShower.LocalScript
